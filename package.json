@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "18.17.1--canary.1800.47418624590.0",
+  "version": "18.17.1--canary.1797.47421463624.0",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
