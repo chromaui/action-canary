@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "19.0.4--canary.1945.50859968222.0",
+  "version": "19.0.4--canary.1954.50861865016.0",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
@@ -76,9 +76,6 @@
     "fetch-blob": "patch:fetch-blob@npm%3A3.2.0#~/.yarn/patches/fetch-blob-npm-3.2.0-28e01becfc.patch"
   },
   "dependenciesMeta": {
-    "@sentry/cli": {
-      "built": true
-    },
     "esbuild": {
       "built": true
     }
@@ -97,7 +94,6 @@
     "@eslint/js": "^9.39.4",
     "@expo/config-plugins": "55.0.8",
     "@expo/config-types": "58.0.3",
-    "@sentry/cli": "^3.8.2",
     "@sentry/node": "^8.30.0",
     "@snyk/dep-graph": "^2.9.0",
     "@storybook/addon-docs": "^10.6.5",
@@ -139,7 +135,6 @@
     "execa": "^10.2.1",
     "fake-tag": "^5.0.0",
     "filesize": "^11.0.29",
-    "formdata-node": "^6.0.3",
     "fs-extra": "^11.4.1",
     "globals": "^15.3.0",
     "https-proxy-agent": "^9.1.0",
@@ -162,6 +157,7 @@
     "pluralize": "^8.0.0",
     "prettier": "^3.2.5",
     "read-package-up": "^12.0.0",
+    "sentry": "^4.8.0",
     "simple-plist": "^1.4.0",
     "snyk-nodejs-lockfile-parser": "2.10.4",
     "snyk-nodejs-plugin": "2.2.1",
